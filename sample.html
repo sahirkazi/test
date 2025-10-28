@@ -1,0 +1,228 @@
+<html>
+<head>
+<style>
+body {
+  background-color: #f0f0f0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.hero-banner {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 4em 2em;
+  width: 100%;
+}
+
+.hero-banner h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.hero-banner p {
+  font-size: 1.5em;
+  margin-top: 0.5em;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  height: 220px;
+  background: #fff480;
+  color: black;
+  position: relative;
+  border-radius: 2.5em;
+  padding: 2em;
+  transition: transform 0.4s ease;
+}
+
+.card .card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5em;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.card .card-top, .card .card-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card .card-top p, .card .card-top .card-title, .card .card-bottom p, .card .card-bottom .card-title {
+  margin: 0;
+}
+
+.card .card-title {
+  font-weight: bold;
+}
+
+.card .card-top p, .card .card-bottom p {
+  font-weight: 600;
+}
+
+.card .card-bottom {
+  align-items: flex-end;
+}
+
+.card .card-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.card .card-image svg {
+  width: 4em;
+  height: 4em;
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  cursor: pointer;
+  transform: scale(0.97);
+}
+
+.card:hover .card-content {
+  transform: scale(0.96);
+}
+
+.card:hover .card-image svg {
+  transform: scale(1.05);
+}
+
+.card:active {
+  transform: scale(0.9);
+}
+
+@media (max-width: 1200px) {
+  .card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+  <header class="hero-banner">
+    <h1>Tools page</h1>
+    <p>Making your life easy &#128578;</p>
+  </header>
+  <div class="card-container">
+    <a href="#">
+    <div class="card">
+      <div class="card-content">
+        <div class="card-top">
+          <span class="card-title">01.</span>
+          <p>Lightning.</p>
+        </div>
+        <div class="card-bottom">
+          <p>Hover Me?</p>
+          <img src="placeholder-32.png" alt="icon">
+        </div>
+      </div>
+      <div class="card-image">
+        <img src="placeholder-48.png" alt="icon">
+      </div>
+    </div>
+    </a>
+    <a href="#">
+    <div class="card">
+      <div class="card-content">
+        <div class="card-top">
+          <span class="card-title">02.</span>
+          <p>Lightning.</p>
+        </div>
+        <div class="card-bottom">
+          <p>Hover Me?</p>
+          <img src="placeholder-32.png" alt="icon">
+        </div>
+      </div>
+      <div class="card-image">
+        <img src="placeholder-48.png" alt="icon">
+      </div>
+    </div>
+    </a>
+    <a href="#">
+    <div class="card">
+      <div class="card-content">
+        <div class="card-top">
+          <span class="card-title">03.</span>
+          <p>Lightning.</p>
+        </div>
+        <div class="card-bottom">
+          <p>Hover Me?</p>
+          <img src="placeholder-32.png" alt="icon">
+        </div>
+      </div>
+      <div class="card-image">
+        <img src="placeholder-48.png" alt="icon">
+      </div>
+    </div>
+    </a>
+    <a href="#">
+    <div class="card">
+      <div class="card-content">
+        <div class="card-top">
+          <span class="card-title">04.</span>
+          <p>Lightning.</p>
+        </div>
+        <div class="card-bottom">
+          <p>Hover Me?</p>
+          <img src="placeholder-32.png" alt="icon">
+        </div>
+      </div>
+      <div class="card-image">
+        <img src="placeholder-48.png" alt="icon">
+      </div>
+    </div>
+    </a>
+    <a href="#">
+    <div class="card">
+      <div class="card-content">
+        <div class="card-top">
+          <span class="card-title">05.</span>
+          <p>Lightning.</p>
+        </div>
+        <div class="card-bottom">
+          <p>Hover Me?</p>
+          <img src="placeholder-32.png" alt="icon">
+        </div>
+      </div>
+      <div class="card-image">
+        <img src="placeholder-48.png" alt="icon">
+      </div>
+    </div>
+    </a>
+  </div>
+</body>
+</html>
